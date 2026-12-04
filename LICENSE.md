@@ -142,28 +142,12 @@ The Author may change the Mod license, but cannot do so retroactively.
 13. Prohibition of Generative AI
 --------
 
-For the purposes of this section, Generative AI means any machine-learning
-system designed or used to generate, complete, transform, or substantially
-modify source code, assets, documentation, or other content in response to
-prompts, examples, or other input. This includes, but is not limited to,
-large language models, AI coding assistants, code-generation systems, and
-image, audio, or 3D-generation systems.
+For the purposes of this section, Generative AI means any machine-learning system designed or used to generate, complete, transform, or substantially modify source code, assets, documentation, or other content in response to prompts, examples, or other input. This includes, but is not limited to, large language models, AI coding assistants, code-generation systems, and image, audio, or 3D-generation systems.
 
-A Mod, Derivative, or Addon may not be created, in whole or in part, using
-Generative AI. This prohibition includes code, assets, and other content
-generated or substantially modified by Generative AI, whether the output is
-used directly or after subsequent editing.
+A Mod, Derivative, or Addon may not be created, in whole or in part, using Generative AI. This prohibition includes code, assets, and other content generated or substantially modified by Generative AI, whether the output is used directly or after subsequent editing.
 
-The User may not distribute, publish, or otherwise make available any Mod,
-Derivative, or Addon that violates this section. No permission or right to
-create or distribute such software is granted under this license.
+The User may not distribute, publish, or otherwise make available any Mod, Derivative, or Addon that violates this section. No permission or right to create or distribute such software is granted under this license.
 
-Ordinary non-generative development tools, including compilers, debuggers,
-static analyzers, formatters, and conventional code-completion features that
-do not generate or substantially rewrite content, are not considered
-Generative AI for the purposes of this section.
+Ordinary non-generative development tools, including compilers, debuggers, static analyzers, formatters, and conventional code-completion features that do not generate or substantially rewrite content, are not considered Generative AI for the purposes of this section.
 
-The Author may request reasonable information concerning the origin of a
-Mod's code and assets when assessing compliance with this section. The
-absence of such information does not, by itself, prove that Generative AI
-was used.
+The Author retains the right to determine, at their sole discretion, whether a Mod, Derivative, Addon, or any of its components has been created or substantially modified using Generative AI.
