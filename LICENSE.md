@@ -1,7 +1,7 @@
 Minecraft Mod Public License
 ============================
 
-Version 2.0.3
+Version 3.0-noAI
 
 0. Definitions
 --------------
@@ -97,7 +97,12 @@ A Derivative must contain changes which a reasonably informed person would consi
 The User may distribute a Derivative if the following conditions are met:
  - The Derivative does not generate revenue.
  - The Derivative provides credit to the Author.
- - The Derivative complies with the Mod license.
+ - The Derivative is released under an Open Source License.
+ - The complete source code of the Derivative must be freely and publicly available, including all source files and materials necessary to build, examine, and modify it.
+ - The chosen Open Source License must grant the public the rights to access, examine, modify, compile, and redistribute the source code of the Derivative, including modified versions.
+ - The chosen license must not revoke or restrict any rights granted to recipients under the license of the original Mod.
+ - The chosen license does not have to be identical to the license of the original Mod.
+ - These requirements apply to all subsequent Derivatives.
 
 8. Right to Assets
 --------
@@ -133,3 +138,32 @@ The Author must make the Mod source freely and publicly available.
 The Author may grant a User the status of Contributor or Author.  
 The Author retains the right to the Mod name.  
 The Author may change the Mod license, but cannot do so retroactively.  
+
+13. Prohibition of Generative AI
+--------
+
+For the purposes of this section, Generative AI means any machine-learning
+system designed or used to generate, complete, transform, or substantially
+modify source code, assets, documentation, or other content in response to
+prompts, examples, or other input. This includes, but is not limited to,
+large language models, AI coding assistants, code-generation systems, and
+image, audio, or 3D-generation systems.
+
+A Mod, Derivative, or Addon may not be created, in whole or in part, using
+Generative AI. This prohibition includes code, assets, and other content
+generated or substantially modified by Generative AI, whether the output is
+used directly or after subsequent editing.
+
+The User may not distribute, publish, or otherwise make available any Mod,
+Derivative, or Addon that violates this section. No permission or right to
+create or distribute such software is granted under this license.
+
+Ordinary non-generative development tools, including compilers, debuggers,
+static analyzers, formatters, and conventional code-completion features that
+do not generate or substantially rewrite content, are not considered
+Generative AI for the purposes of this section.
+
+The Author may request reasonable information concerning the origin of a
+Mod's code and assets when assessing compliance with this section. The
+absence of such information does not, by itself, prove that Generative AI
+was used.
