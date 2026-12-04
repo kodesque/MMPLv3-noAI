@@ -1,4 +1,4 @@
-TL;DR - Minecraft Mod Public License v3.0-noAI
+## TL;DR - Minecraft Mod Public License v3.0-noAI
 
 - You may not redistribute the original Mod without explicit permission from the Author or an authorized Distributor.
 - You may create and distribute Derivatives, provided they contain significant changes, do not generate revenue, and credit the original Author.
